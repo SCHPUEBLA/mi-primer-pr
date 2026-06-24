@@ -1,6 +1,6 @@
 # Mi Primer Proyecto
 
-Bienvenido a este repositorio de ejemlo.
+Bienvenido a este repositorio de ejemplo.
 
 ## Descripcion
 
